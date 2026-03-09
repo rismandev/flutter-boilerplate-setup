@@ -112,13 +112,3 @@ lib/features/authentication/
     └── widgets/
         └── login_form.dart
 ```
-
-### Next Steps
-
-Pada branch selanjutnya akan ditambahkan:
-- State management (BLoC/Riverpod/Provider)
-- Dependency injection (get_it)
-- Routing & navigation
-- API integration
-- Local storage (Hive/SharedPreferences)
-- Testing setup
