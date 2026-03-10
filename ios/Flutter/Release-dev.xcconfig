@@ -1,0 +1,6 @@
+#include "Release.xcconfig"
+
+FLUTTER_TARGET=lib/main_dev.dart
+PRODUCT_BUNDLE_IDENTIFIER=com.example.flutterBoilerplateSetup.dev
+PRODUCT_NAME=Flutter Boilerplate (DEV)
+DISPLAY_NAME=Flutter Boilerplate (DEV)
